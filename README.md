@@ -28,7 +28,7 @@ The repository contains 11 weekly assignments covering important concepts and pr
 
 ---
 
-##  What I Explored
+## What I Explored
 
 Through these assignments, I worked with several important Generative AI concepts:
 
@@ -61,20 +61,18 @@ The assignments use a combination of Python libraries and deep learning framewor
 
 ---
 
-##  Getting Started
+## Getting Started
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+git clone https://github.com/athulkkoshy/GEN_AI_ASSIGNMENT.git
 ```
-
-Replace the URL with your actual GitHub repository link.
 
 ### 2. Navigate to the Project Folder
 
 ```bash
-cd YOUR-REPOSITORY
+cd GEN_AI_ASSIGNMENT
 ```
 
 ### 3. Open the Notebooks
@@ -97,28 +95,29 @@ You can open the notebooks using either:
 
 ## Repository Structure
 
+The notebooks are named with two-digit assignment numbers so they appear in the correct sequence.
+
 ```text
-Generative-AI-Assignments/
+GEN_AI_ASSIGNMENT/
 │
-├── Assignment1_GenAI.ipynb
-├── Assignment2_GenAI.ipynb
-├── Assignment3_GenAI.ipynb
-├── Assignment4_GenAI.ipynb
-├── Assignment5_GenAI.ipynb
-├── Assignment6_GenAI.ipynb
-├── Assignment7_GenAI.ipynb
-├── Assignment8_GenAI.ipynb
-├── Assignment9_GenAI.ipynb
-├── Assignment10_GenAI.ipynb
-├── Assignment11_GenAI.ipynb
+├── Assignment_01_Generative_vs_Discriminative_Models.ipynb
+├── Assignment_02_GPT2_Text_Generation.ipynb
+├── Assignment_03_GPT2_Bias_Analysis.ipynb
+├── Assignment_04_DCGAN_Fashion_MNIST.ipynb
+├── Assignment_05_StyleGAN2_Latent_Space.ipynb
+├── Assignment_06_AI_Style_Transfer.ipynb
+├── Assignment_07_GAN_Mode_Collapse.ipynb
+├── Assignment_08_VAE_Latent_Space.ipynb
+├── Assignment_09_VAE_Compression_Denoising.ipynb
+├── Assignment_10_GAN_vs_VAE_Comparison.ipynb
+├── Assignment_11_GPT2_Fine_Tuning.ipynb
 │
-├── LICENSE
 └── README.md
 ```
 
 ---
 
-##  Learning Outcomes
+## Learning Outcomes
 
 By completing these assignments, I gained practical exposure to:
 
@@ -132,7 +131,7 @@ By completing these assignments, I gained practical exposure to:
 
 ---
 
-##  Author
+## Author
 
 **Athul K Koshy**
 
@@ -144,8 +143,5 @@ Alliance University, Bengaluru, India
 - **Portfolio:** [Visit my portfolio](https://athulkkoshy1.netlify.app/)
 
 ---
-
-
-
 
 ⭐ **Thank you for visiting my repository!**
